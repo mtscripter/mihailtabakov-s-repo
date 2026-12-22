@@ -1,0 +1,252 @@
+body {
+    background-color: #212121;
+    color: #fff;
+    .sidebar {
+        width: 240px;             
+        background-color: #262522; 
+        height: 100vh;           
+        position: fixed;         
+        top: 0;
+        left: 0;
+        padding-top: 15px;
+        box-sizing: border-box;
+    }
+    .chess-title {
+        font-family: Arial, sans-serif;
+        font-size: 40px;
+        font-weight: bold;
+        color: #ffffff;
+        margin-left: 10px;
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+    .chess-btn {
+        display: inline-block;
+        background-color: #81b64c;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        font-size: 22px;
+        font-weight: bold;
+        text-decoration: none;
+        padding: 15px 35px;
+        border-radius: 10px;
+        border-bottom: 5px solid #45753c;
+        display: inline-block;
+        margin-top: 20px; 
+        margin-left: 10px; 
+    }
+    .chess-btn:hover {
+        background-color: #a3d160;
+    }
+    .puzzle-btn {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: calc(100% - 20px);
+        box-sizing: border-box;
+        background-color: #404040;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        font-size: 18px;
+        font-weight: bold;
+        text-decoration: none;
+        padding: 12px 15px;
+        border-radius: 10px;
+        border-bottom: 5px solid #2f2f2f;
+        margin-top: 12px; 
+        margin-left: 10px; 
+    }
+    .puzzle-btn:hover {
+        background-color: #545454;
+    }
+    .learn-btn {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: calc(100% - 20px);
+        box-sizing: border-box;
+        background-color: #404040;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        font-size: 18px;
+        font-weight: bold;
+        text-decoration: none;
+        padding: 12px 15px;
+        border-radius: 10px;
+        border-bottom: 5px solid #2f2f2f;
+        margin-top: 12px; 
+        margin-left: 10px; 
+    }
+    .learn-btn:hover {
+        background-color: #545454;
+    }
+    .training-btn {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: calc(100% - 20px);
+        box-sizing: border-box;
+        background-color: #404040;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        font-size: 18px;
+        font-weight: bold;
+        text-decoration: none;
+        padding: 12px 15px;
+        border-radius: 10px;
+        border-bottom: 5px solid #2f2f2f;
+        margin-top: 12px; 
+        margin-left: 10px; 
+    }
+    .training-btn:hover {
+        background-color: #545454;
+    }
+    .watch-btn {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: calc(100% - 20px);
+        box-sizing: border-box;
+        background-color: #404040;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        font-size: 18px;
+        font-weight: bold;
+        text-decoration: none;
+        padding: 12px 15px;
+        border-radius: 10px;
+        border-bottom: 5px solid #2f2f2f;
+        margin-top: 12px; 
+        margin-left: 10px; 
+    }
+    .watch-btn:hover {
+        background-color: #545454;
+    }
+    .community-btn {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: calc(100% - 20px);
+        box-sizing: border-box;
+        background-color: #404040;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        font-size: 18px;
+        font-weight: bold;
+        text-decoration: none;
+        padding: 12px 15px;
+        border-radius: 10px;
+        border-bottom: 5px solid #2f2f2f;
+        margin-top: 12px; 
+        margin-left: 10px; 
+    }
+    .community-btn:hover {
+        background-color: #545454;
+    }
+    .bottom-left-menu {
+        position: fixed;
+        bottom: 20px;
+        left: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        width: 220px;
+        z-index: 100;
+    }
+    .search-box {
+        display: flex;
+        align-items: center;
+        background-color: #262522;
+        border: 1px solid #404040;
+        border-radius: 6px;
+        padding: 8px 12px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .search-box input {
+        background-color: transparent; 
+        border: none;                  
+        outline: none;                
+        color: #ffffff;              
+        width: 100%;                   
+        font-size: 15px;
+    }
+    .login-btn {
+        width: 100%;
+        background-color: #363532;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        font-weight: bold;
+        border: none;
+        border-bottom: 3px solid #262522;
+        border-radius: 8px;
+        padding: 12px 0;
+        cursor: pointer;
+        text-align: center;
+    }
+    .login-btn:hover {
+        background-color: #454441;
+    }
+
+    .board {
+        width: 480px;
+        height: 480px;
+        border: 2px solid #1f1f1f;
+    }
+    .row {
+        display: flex;
+    }
+    .row div {
+        width: 60px;
+        height: 60px;
+      font-size: 40px;
+        text-align: center;
+        line-height: 60px;
+        background-color: #EBECD0;
+    }
+    .row:nth-child(odd) div:nth-child(even) {
+        background-color: #739552;
+    }
+    .row:nth-child(even) div:nth-child(odd) {
+        background-color: #739552;
+    }
+    .w {
+        color: #ffffff;
+        text-shadow: 1px 1px 2px #000000;
+    }
+    .b {
+        color: #1f1f1f;
+    }
+    .main {
+        margin-left: 600px;
+        padding-top: 100px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 50px;
+    }
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .btn {
+        display: block;
+        width: 240px;
+        height: 60px;
+        line-height: 60px;
+        text-align: center;
+        text-decoration: none;
+        background-color: #81B64C;
+        border-radius: 10px;
+        border-bottom: 5px solid #45753c;
+        font-family: Arial, sans-serif;
+        font-size: 20px;
+        font-weight: bold;
+        color: #ffffff;
+    }
+    .btn:hover {
+        background-color: #a3d160;
+    }
+}
